@@ -43,7 +43,9 @@
         return;
       }
       var subject = "Quote request from " + first + " " + last;
+      var when = new Date().toLocaleString("en-US", {timeZone: "America/New_York", weekday: "short", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short"});
       var body = [
+        "Submitted (Florida time): " + when,
         "Name: " + first + " " + last,
         type ? "Type: " + type : "",
         "Phone: " + phone,
